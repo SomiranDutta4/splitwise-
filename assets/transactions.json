@@ -1,0 +1,241 @@
+[
+  {
+    "id": "t1",
+    "title": "Lunch at Cafe",
+    "group": {
+      "id": "g1",
+      "name": "Trip to Goa"
+    },
+    "isGroupTransaction": true,
+    "amount": 100,
+    "paidBy": {
+      "id": "u1",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "users": [
+      {
+        "amount": 50,
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        }
+      },
+      {
+        "amount": 30,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },
+      {
+        "amount": 20,
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        }
+      }
+    ],
+    "time": "2025-10-12T13:00:00Z"
+  },
+  {
+    "id": "t2",
+    "title": "Taxi Ride",
+    "group": {},
+    "isGroupTransaction": false,
+    "amount": 30,
+    "paidBy": {
+      "id": "u2",
+      "name": "Bob",
+      "email": "bob@example.com",
+      "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "users": [
+      {
+        "amount": 15,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },
+            {
+        "amount": 15,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },      {
+        "amount": 15,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },      {
+        "amount": 15,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },      {
+        "amount": 15,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },
+      {
+        "amount": 15,
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        }
+      }
+    ],
+    "time": "2025-10-13T09:00:00Z"
+  },
+  {
+    "id": "t3",
+    "title": "Movie Tickets",
+    "group": {
+      "id": "g2",
+      "name": "Weekend Chill"
+    },
+    "isGroupTransaction": true,
+    "amount": 60,
+    "paidBy": {
+      "id": "u5",
+      "name": "Ethan",
+      "email": "ethan@example.com",
+      "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "users": [
+      {
+        "amount": 20,
+        "user": {
+          "id": "u5",
+          "name": "Ethan",
+          "email": "ethan@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+        }
+      },
+      {
+        "amount": 20,
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        }
+      },
+      {
+        "amount": 20,
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        }
+      }
+    ],
+    "time": "2025-10-16T18:00:00Z"
+  },
+  {
+    "id": "t4",
+    "title": "Dinner at Italian Place",
+    "group": {
+      "id": "g3",
+      "name": "Office Buddies"
+    },
+    "isGroupTransaction": true,
+    "amount": 120,
+    "paidBy": {
+      "id": "u3",
+      "name": "Charlie",
+      "email": "charlie@example.com",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "users": [
+      {
+        "amount": 40,
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        }
+      },
+      {
+        "amount": 40,
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        }
+      },
+      {
+        "amount": 40,
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        }
+      }
+    ],
+    "time": "2025-10-14T19:30:00Z"
+  },
+  {
+    "id": "t5",
+    "title": "Weekend Hiking Snacks",
+    "group": {},
+    "isGroupTransaction": false,
+    "amount": 30,
+    "paidBy": {
+      "id": "u1",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "users": [
+      {
+        "amount": 15,
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        }
+      },
+      {
+        "amount": 15,
+        "user": {
+          "id": "u4",
+          "name": "Diana",
+          "email": "diana@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/4.jpg"
+        }
+      }
+    ],
+    "time": "2025-10-17T08:30:00Z"
+  }
+]

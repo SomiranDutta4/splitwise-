@@ -1,0 +1,383 @@
+[
+  {
+    "id": "g1",
+    "name": "Trip to Goa",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": 20
+      },
+      {
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "getsMoney": -200
+      },
+      {
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "getsMoney": 0
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t1",
+        "paidBy": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "amount": 100,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": 50},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": -30},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Lunch at beach",
+        "date": "2025-10-12T13:00:00Z"
+      },
+      {
+        "id": "t2",
+        "paidBy": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "amount": 60,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": -20},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": 40},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Boat ride",
+        "date": "2025-10-13T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "name": "Dinner Club",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": -40
+      },
+      {
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "getsMoney": 30
+      },
+      {
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "getsMoney": 10
+      },
+      {
+        "user": {
+          "id": "u4",
+          "name": "Diana",
+          "email": "diana@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/4.jpg"
+        },
+        "getsMoney": 0
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t3",
+        "paidBy": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "amount": 200,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": -50},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": 30},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": 20},
+          {"user": {"id": "u4", "name": "Diana"}, "amount": 0}
+        ],
+        "description": "Dinner at Italian place",
+        "date": "2025-10-14T19:30:00Z"
+      },
+      {
+        "id": "t4",
+        "paidBy": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "amount": 120,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": -40},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": 50},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -10},
+          {"user": {"id": "u4", "name": "Diana"}, "amount": 20}
+        ],
+        "description": "Desserts",
+        "date": "2025-10-15T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "name": "Movie Night",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": 0
+      },
+      {
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "getsMoney": -10
+      },
+      {
+        "user": {
+          "id": "u5",
+          "name": "Ethan",
+          "email": "ethan@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+        },
+        "getsMoney": 20
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t5",
+        "paidBy": {
+          "id": "u5",
+          "name": "Ethan",
+          "email": "ethan@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/5.jpg"
+        },
+        "amount": 50,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": 0},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -10},
+          {"user": {"id": "u5", "name": "Ethan"}, "amount": 60}
+        ],
+        "description": "Movie tickets",
+        "date": "2025-10-16T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "name": "Weekend Hiking",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": 15
+      },
+      {
+        "user": {
+          "id": "u4",
+          "name": "Diana",
+          "email": "diana@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/4.jpg"
+        },
+        "getsMoney": -15
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t6",
+        "paidBy": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "amount": 30,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": 15},
+          {"user": {"id": "u4", "name": "Diana"}, "amount": -15}
+        ],
+        "description": "Hiking snacks",
+        "date": "2025-10-17T08:30:00Z"
+      }
+    ]
+  },
+    {
+    "id": "g1",
+    "name": "Trip to Goa",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": 20
+      },
+      {
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "getsMoney": -20
+      },
+      {
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "getsMoney": 0
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t1",
+        "paidBy": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "amount": 100,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": 50},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": -30},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Lunch at beach",
+        "date": "2025-10-12T13:00:00Z"
+      },
+      {
+        "id": "t2",
+        "paidBy": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "amount": 60,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": -20},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": 40},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Boat ride",
+        "date": "2025-10-13T10:00:00Z"
+      }
+    ]
+  },
+    {
+    "id": "g1",
+    "name": "Trip to Goa",
+    "members": [
+      {
+        "user": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "getsMoney": 20
+      },
+      {
+        "user": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "getsMoney": -20
+      },
+      {
+        "user": {
+          "id": "u3",
+          "name": "Charlie",
+          "email": "charlie@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+        },
+        "getsMoney": 0
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t1",
+        "paidBy": {
+          "id": "u1",
+          "name": "Alice",
+          "email": "alice@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "amount": 100,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": 50},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": -30},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Lunch at beach",
+        "date": "2025-10-12T13:00:00Z"
+      },
+      {
+        "id": "t2",
+        "paidBy": {
+          "id": "u2",
+          "name": "Bob",
+          "email": "bob@example.com",
+          "profilePic": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "amount": 60,
+        "split": [
+          {"user": {"id": "u1", "name": "Alice"}, "amount": -20},
+          {"user": {"id": "u2", "name": "Bob"}, "amount": 40},
+          {"user": {"id": "u3", "name": "Charlie"}, "amount": -20}
+        ],
+        "description": "Boat ride",
+        "date": "2025-10-13T10:00:00Z"
+      }
+    ]
+  }
+]
